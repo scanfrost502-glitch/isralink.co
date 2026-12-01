@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import './globals.css';import Header from './components/Header';import Footer from './components/Footer';
+export const metadata:Metadata={title:'ISRALINK | Smart Homes & Electrical Engineering',description:'Smart home automation, professional electrical installations, house wiring and electronic interior lighting in Lagos, Nigeria.',openGraph:{title:'ISRALINK — Engineering Power. Designing Comfort.',description:'Smart home automation and electrical engineering solutions.',type:'website'}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><Header/><main>{children}</main><Footer/></body></html>}

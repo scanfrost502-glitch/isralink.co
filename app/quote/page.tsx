@@ -1,0 +1,2 @@
+import QuoteForm from '../components/QuoteForm';
+export default function Quote(){return <><section className="page-hero"><div className="container"><div className="eyebrow">Project enquiry</div><h1>Let's plan something <span className="lime">better.</span></h1><p>Complete the form below. It will prepare a WhatsApp message for our team with your project details.</p></div></section><section className="section"><div className="container"><QuoteForm/></div></section></>}
